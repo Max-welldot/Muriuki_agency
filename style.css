@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: white;
+}
+
+/* NAV */
+.nav {
+    padding: 15px;
+    text-align: center;
+}
+
+.logo {
+    width: 120px;
+    max-width: 80%;
+}
+
+/* HERO */
+.hero {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 22px;
+    color: gold;
+}
+
+.hero p {
+    margin-top: 15px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+.card {
+    background: #1a1a1a;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+/* DEMO */
+.demo-box {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+/* CTA */
+.cta {
+    background: gold;
+    color: black;
+}
+
+.btn.dark {
+    background: black;
+    color: gold;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    background: gold;
+    color: black;
+    padding: 12px;
+    border-radius: 50%;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.demo-link {
+    display: block;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.demo-link:hover {
+    opacity: 0.8;
+}
